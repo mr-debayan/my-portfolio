@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debayan Bhattacharya — Researcher & Educator</title>
+    <meta name="description"
+        content="Debayan Bhattacharya — PhD Scholar at IIT Gandhinagar | Assistant Professor, CSE(DS) | Expert in Eye Tracking, Cognitive Load, HCI, Biomarker-based Data Analysis">
+    <meta property="og:title" content="Debayan Bhattacharya — Researcher & Educator">
+    <meta property="og:description"
+        content="PhD Scholar at IIT Gandhinagar | Assistant Professor with 10+ years of teaching experience | Research in Eye Tracking, Cognitive Systems, and Educational Technology">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-monogram">DB</span>
+                <span class="logo-name">Debayan</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#research" class="nav-link">Research</a></li>
+                <li><a href="#publications" class="nav-link">Publications</a></li>
+                <li><a href="#teaching" class="nav-link">Teaching</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#profiles" class="nav-link">Profiles</a></li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════ HERO SECTION ═══════════════════ -->
+    <section class="hero" id="hero">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-chalkboard-teacher"></i> Researcher & Educator
+            </div>
+            <h1 class="hero-name">
+                <span class="name-main">Debayan Bhattacharya</span>
+            </h1>
+            <div class="hero-typing">
+                <span class="typing-prefix">I am a</span>
+                <span class="typing-text" id="typingText"></span>
+                <span class="typing-cursor">|</span>
+            </div>
+            <p class="hero-tagline">
+                Exploring the intersection of <strong>Cognitive Science</strong>, <strong>Eye Tracking</strong>, and
+                <strong>Human-Computer Interaction</strong> — with 10+ years of teaching passion.
+            </p>
+            <div class="hero-cta">
+                <a href="#research" class="btn btn-primary">
+                    <i class="fas fa-flask"></i> Explore Research
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i class="fas fa-envelope"></i> Get in Touch
+                </a>
+                <a href="https://debayanbh.wordpress.com/others/cv/" target="_blank" class="btn btn-ghost">
+                    <i class="fas fa-download"></i> Download CV
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="10">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Years Teaching</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="3">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Publications</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="1200">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">LinkedIn Followers</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">FDP Courses</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ ABOUT SECTION ═══════════════════ -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-user"></i> About Me</span>
+                <h2 class="section-title">Researcher · Educator · Innovator</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <div class="image-frame">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                            <span>Debayan Bhattacharya</span>
+                        </div>
+                        <div class="image-decoration"></div>
+                    </div>
+                    <div class="about-quick-info">
+                        <div class="quick-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>IIT Gandhinagar, Gujarat</span>
+                        </div>
+                        <div class="quick-item">
+                            <i class="fas fa-building"></i>
+                            <span>Future Institute of Technology, Kolkata</span>
+                        </div>
+                        <div class="quick-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>debayanbh@wordpress.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal-right">
+                    <p class="about-lead">
+                        I am a <strong>PhD Scholar</strong> at the <strong>Indian Institute of Technology (IIT)
+                            Gandhinagar</strong> in Electrical Engineering and an <strong>Assistant Professor</strong>
+                        at
+                        the Department of CSE (Data Science) at <strong>Future Institute of Technology</strong>, Kolkata
+                        with over <strong>10 years of teaching experience</strong>.
+                    </p>
+                    <p>
+                        My research focuses on understanding human cognition through <strong>eye tracking</strong>,
+                        <strong>physiological biomarkers</strong> (GSR, PPG, ECG, EMG), and <strong>cognitive load
+                            analysis</strong>. Previously, I worked as a researcher at <strong>IIT Kharagpur</strong>
+                        studying the effect of anxiety in visual reasoning using eye tracking and physiological signals.
+                    </p>
+                    <p>
+                        I am passionate about <strong>educational technology</strong> — having contributed to the
+                        Customised Visualization Integration System (CuVIS) at IIT Bombay, designed learner-centric
+                        MOOCs, and served as a resource person for FDP courses on Moodle-based OBE.
+                    </p>
+
+                    <div class="about-education">
+                        <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                        <div class="edu-timeline">
+                            <div class="edu-item">
+                                <span class="edu-year">2024 – 2028</span>
+                                <div class="edu-details">
+                                    <strong>PhD in Electrical Engineering</strong> <em>(Ongoing)</em>
+                                    <span>IIT Gandhinagar</span>
+                                </div>
+                            </div>
+                            <div class="edu-item">
+                                <span class="edu-year">2023 – 2025</span>
+                                <div class="edu-details">
+                                    <strong>Diploma in Data Science</strong> <em>(Ongoing)</em>
+                                    <span>IIT Madras</span>
+                                </div>
+                            </div>
+                            <div class="edu-item">
+                                <span class="edu-year">2011 – 2013</span>
+                                <div class="edu-details">
+                                    <strong>M.Tech in Electrical Engineering</strong>
+                                    <span>University of Calcutta (Rajabazar Science College)</span>
+                                </div>
+                            </div>
+                            <div class="edu-item">
+                                <span class="edu-year">2008 – 2011</span>
+                                <div class="edu-details">
+                                    <strong>B.Tech in Electrical Engineering</strong>
+                                    <span>University of Calcutta (Rajabazar Science College)</span>
+                                </div>
+                            </div>
+                            <div class="edu-item">
+                                <span class="edu-year">2004 – 2008</span>
+                                <div class="edu-details">
+                                    <strong>B.Sc (Hons.) in Physics</strong>
+                                    <span>Ramakrishna Mission Residential College, Narendrapur</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ RESEARCH SECTION ═══════════════════ -->
+    <section class="section research-section" id="research">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-flask"></i> Research</span>
+                <h2 class="section-title">Research Interests & Projects</h2>
+                <p class="section-subtitle">Bridging cognitive science, engineering, and education through
+                    interdisciplinary research</p>
+            </div>
+
+            <div class="research-grid">
+                <!-- Cognitive & Affective Systems -->
+                <div class="research-card reveal-up" data-delay="0">
+                    <div class="research-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Cognitive & Affective Systems</h3>
+                    <p>Studying human cognitive processes through physiological signals and behavioral patterns to
+                        understand cognitive load, stress, and anxiety in task performance.</p>
+                    <ul class="research-tags">
+                        <li>Cognitive Load Theory</li>
+                        <li>Affective Computing</li>
+                        <li>Visual Reasoning</li>
+                    </ul>
+                </div>
+
+                <!-- Eye Tracking -->
+                <div class="research-card reveal-up" data-delay="100">
+                    <div class="research-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Eye Tracking & Gaze Prediction</h3>
+                    <p>Analyzing fixation patterns, scan paths, and pupil dynamics to gain insights into cognitive
+                        processes during visual reasoning tasks with varying complexity.</p>
+                    <ul class="research-tags">
+                        <li>Fixation Analysis</li>
+                        <li>AOI Statistics</li>
+                        <li>Gaze Prediction</li>
+                        <li>Deep Learning</li>
+                    </ul>
+                </div>
+
+                <!-- Biomarker Analysis -->
+                <div class="research-card reveal-up" data-delay="200">
+                    <div class="research-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Biomarker-based Data Analysis</h3>
+                    <p>Leveraging physiological signals — GSR, PPG, ECG, and EMG — for objective measurement of
+                        cognitive and emotional states during human-computer interaction.</p>
+                    <ul class="research-tags">
+                        <li>GSR</li>
+                        <li>PPG</li>
+                        <li>ECG</li>
+                        <li>EMG</li>
+                        <li>HRV Analysis</li>
+                    </ul>
+                </div>
+
+                <!-- Educational Technology -->
+                <div class="research-card reveal-up" data-delay="300">
+                    <div class="research-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Educational Technology</h3>
+                    <p>Designing learner-centric MOOCs, OBE-based courseware using Moodle, and contributing to
+                        visualization tools like CuVIS at IIT Bombay for enhanced learning.</p>
+                    <ul class="research-tags">
+                        <li>MOOC Design</li>
+                        <li>CuVIS</li>
+                        <li>iSAT</li>
+                        <li>Moodle OBE</li>
+                    </ul>
+                </div>
+
+                <!-- Electrical Engineering -->
+                <div class="research-card reveal-up" data-delay="400">
+                    <div class="research-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Embedded Systems & IoT</h3>
+                    <p>Microcontroller-based system design including SPWM inverters, smart garbage monitoring systems,
+                        solar PV applications, and smart metering solutions.</p>
+                    <ul class="research-tags">
+                        <li>Microcontroller</li>
+                        <li>Inverter Design</li>
+                        <li>Solar PV</li>
+                        <li>Smart Metering</li>
+                    </ul>
+                </div>
+
+                <!-- Healthcare / Fall Risk -->
+                <div class="research-card reveal-up" data-delay="500">
+                    <div class="research-icon">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <h3>Healthcare Engineering</h3>
+                    <p>Exploring fall risk prediction using wearable sensors, IMU-based gait analysis, and AI-driven
+                        clinical decision support at the intersection of health and technology.</p>
+                    <ul class="research-tags">
+                        <li>Fall Risk</li>
+                        <li>Wearable Sensors</li>
+                        <li>IMU</li>
+                        <li>Gait Analysis</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ PUBLICATIONS SECTION ═══════════════════ -->
+    <section class="section publications-section" id="publications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-file-alt"></i> Publications</span>
+                <h2 class="section-title">Selected Publications</h2>
+                <p class="section-subtitle">Peer-reviewed conference papers and ongoing research contributions</p>
+            </div>
+
+            <div class="publications-list">
+                <div class="pub-item reveal-up">
+                    <div class="pub-year">2026</div>
+                    <div class="pub-content">
+                        <span class="pub-type">Conference Paper</span>
+                        <h3>Cognitive Load Analysis in Visual Reasoning Tasks</h3>
+                        <p class="pub-venue">
+                            <i class="fas fa-map-marker-alt"></i> HCICC 2026 — International Conference on
+                            Human-Computer Interaction & Cognitive Computing
+                        </p>
+                        <p class="pub-details">Submitted to Springer LNCS. Analyzing fixation-based metrics and
+                            NASA-TLX for cognitive load assessment across varying visual complexity levels.</p>
+                        <div class="pub-status">
+                            <span class="status-badge submitted">Submitted</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item reveal-up">
+                    <div class="pub-year">2024</div>
+                    <div class="pub-content">
+                        <span class="pub-type">Conference Paper</span>
+                        <h3>Visualisation Patterns in Visual Reasoning Tasks with Different Complexity Levels: Insights
+                            from Human and Machine Approach</h3>
+                        <p class="pub-venue">
+                            <i class="fas fa-map-marker-alt"></i> T4E 2024 — IEEE International Conference on Technology
+                            for Education
+                        </p>
+                        <p class="pub-details">Published in Springer Lecture Notes in Educational Technology. Explores
+                            eye-tracking visualization patterns for understanding human visual reasoning.</p>
+                        <div class="pub-status">
+                            <span class="status-badge published">Published — Springer LNET</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item reveal-up">
+                    <div class="pub-year">2024</div>
+                    <div class="pub-content">
+                        <span class="pub-type">Conference Paper</span>
+                        <h3>Prediction of Gaze Point using Deep Learning and Raspberry Pi</h3>
+                        <p class="pub-venue">
+                            <i class="fas fa-map-marker-alt"></i> RAAISA 2024 — International Conference on Recent
+                            Advances in AI and Smart Applications
+                        </p>
+                        <p class="pub-details">Published in Springer Lecture Notes in Networks and Systems. Implements
+                            real-time gaze prediction on edge devices using deep learning.</p>
+                        <div class="pub-status">
+                            <span class="status-badge published">Published — Springer LNNS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pub-item reveal-up">
+                    <div class="pub-year">2013</div>
+                    <div class="pub-content">
+                        <span class="pub-type">Conference Paper</span>
+                        <h3>Microcontroller-based Single-phase SPWM Inverter for Variable Frequency Application</h3>
+                        <p class="pub-venue">
+                            <i class="fas fa-map-marker-alt"></i> National Conference, Anna University
+                        </p>
+                        <p class="pub-details">Early research on embedded systems and power electronics — designing
+                            SPWM inverter circuits using microcontrollers for variable frequency drives.</p>
+                        <div class="pub-status">
+                            <span class="status-badge published">Published</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ TEACHING SECTION ═══════════════════ -->
+    <section class="section teaching-section" id="teaching">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-chalkboard"></i> Teaching</span>
+                <h2 class="section-title">Teaching Experience</h2>
+                <p class="section-subtitle">10+ years of shaping minds across Electrical Engineering & Data Science</p>
+            </div>
+
+            <div class="teaching-overview">
+                <div class="teaching-position reveal-up">
+                    <div class="position-header">
+                        <div class="position-icon"><i class="fas fa-university"></i></div>
+                        <div>
+                            <h3>Assistant Professor</h3>
+                            <p>Future Institute of Technology, Kolkata</p>
+                            <span class="position-period">2014 – Present · 10+ Years</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="teaching-position reveal-up">
+                    <div class="position-header">
+                        <div class="position-icon"><i class="fas fa-user-graduate"></i></div>
+                        <div>
+                            <h3>Teaching Assistant</h3>
+                            <p>Department of EE, University of Calcutta</p>
+                            <span class="position-period">2012 – 2013</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="courses-heading"><i class="fas fa-book-open"></i> Courses Taught</h3>
+            <div class="courses-grid">
+                <div class="course-card reveal-up">
+                    <div class="course-icon"><i class="fas fa-bolt"></i></div>
+                    <h4>Power System Analysis</h4>
+                    <span class="course-dept">Electrical Engineering</span>
+                </div>
+                <div class="course-card reveal-up">
+                    <div class="course-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h4>Power System Protection</h4>
+                    <span class="course-dept">Electrical Engineering</span>
+                </div>
+                <div class="course-card reveal-up">
+                    <div class="course-icon"><i class="fas fa-cogs"></i></div>
+                    <h4>Power System Operation & Control</h4>
+                    <span class="course-dept">Electrical Engineering</span>
+                </div>
+                <div class="course-card reveal-up">
+                    <div class="course-icon"><i class="fas fa-project-diagram"></i></div>
+                    <h4>Network & Circuit Theory</h4>
+                    <span class="course-dept">Electrical Engineering</span>
+                </div>
+                <div class="course-card reveal-up">
+                    <div class="course-icon"><i class="fas fa-plug"></i></div>
+                    <h4>Basic Electrical Engineering</h4>
+                    <span class="course-dept">Electrical Engineering</span>
+                </div>
+                <div class="course-card reveal-up">
+                    <div class="course-icon"><i class="fas fa-database"></i></div>
+                    <h4>Data Mining</h4>
+                    <span class="course-dept">CSE (Data Science)</span>
+                </div>
+            </div>
+
+            <h3 class="courses-heading"><i class="fas fa-user-tie"></i> Project Mentoring</h3>
+            <div class="mentoring-info reveal-up">
+                <p>Supervised multiple B.Tech projects in Electrical Engineering and Data Science, guiding students
+                    through research methodology, implementation, and technical writing.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ ACHIEVEMENTS SECTION ═══════════════════ -->
+    <section class="section achievements-section" id="achievements">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-trophy"></i> Achievements</span>
+                <h2 class="section-title">Milestones & Activities</h2>
+            </div>
+
+            <div class="achievements-timeline">
+                <div class="timeline-line"></div>
+
+                <div class="achievement-item reveal-up" data-year="2026">
+                    <div class="achievement-dot"></div>
+                    <div class="achievement-card">
+                        <span class="achievement-date">Jan–Feb 2026</span>
+                        <h3><i class="fas fa-chalkboard-teacher"></i> Session Instructor — HealthX-2026</h3>
+                        <p>Served as session instructor at HealthX-2026, a 5-day intensive workshop bridging healthcare
+                            and technology.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-item reveal-up" data-year="2026">
+                    <div class="achievement-dot"></div>
+                    <div class="achievement-card">
+                        <span class="achievement-date">Jan 2026</span>
+                        <h3><i class="fas fa-cloud"></i> AI Research using Cloud Workshop</h3>
+                        <p>Attended workshop on AI Research using Cloud at IIT Gandhinagar.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-item reveal-up" data-year="2025">
+                    <div class="achievement-dot"></div>
+                    <div class="achievement-card">
+                        <span class="achievement-date">Dec 2025</span>
+                        <h3><i class="fas fa-stethoscope"></i> FEH-2025 Conference</h3>
+                        <p>Participated in the International Conference on Frontiers of Engineering in Healthcare
+                            (FEH-2025) at IIT Gandhinagar & Gujarat Technological University.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-item reveal-up" data-year="2025">
+                    <div class="achievement-dot"></div>
+                    <div class="achievement-card">
+                        <span class="achievement-date">Nov 2025</span>
+                        <h3><i class="fas fa-rocket"></i> IITGN Deep Tech Venture Summit</h3>
+                        <p>Attended the IITGN Deep Tech Venture Summit 2025 exploring cutting-edge technology
+                            innovations.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-item reveal-up" data-year="2025">
+                    <div class="achievement-dot"></div>
+                    <div class="achievement-card">
+                        <span class="achievement-date">Oct 2025</span>
+                        <h3><i class="fas fa-brain"></i> Python for Computational Neuroscience</h3>
+                        <p>Completed course on Python for Computational Neuroscience via Neuromatch Academy.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-item reveal-up" data-year="2025">
+                    <div class="achievement-dot"></div>
+                    <div class="achievement-card">
+                        <span class="achievement-date">Apr 2025</span>
+                        <h3><i class="fas fa-industry"></i> Industry Visit — Banas Dairy, Gujarat</h3>
+                        <p>Industrial visit as part of Electronic Instrumentation course (Prof. Uttama Lahiri, IIT
+                            Gandhinagar).</p>
+                    </div>
+                </div>
+
+                <div class="achievement-item reveal-up" data-year="2025">
+                    <div class="achievement-dot"></div>
+                    <div class="achievement-card">
+                        <span class="achievement-date">Jan 2025</span>
+                        <h3><i class="fas fa-star"></i> Met Fields Medal Winner — Manjul Bhargava</h3>
+                        <p>Attended keynote lecture by Manjul Bhargava (Fields Medal, Princeton) at Ganit Sammelan, IIT
+                            Gandhinagar.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-item reveal-up" data-year="2023">
+                    <div class="achievement-dot"></div>
+                    <div class="achievement-card">
+                        <span class="achievement-date">2023</span>
+                        <h3><i class="fas fa-microscope"></i> Workshop — Rekhi Centre, IIT Kharagpur</h3>
+                        <p>Attended research workshop at the Rekhi Centre of Excellence, IIT Kharagpur in Cognitive
+                            Science.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-item reveal-up" data-year="2020">
+                    <div class="achievement-dot"></div>
+                    <div class="achievement-card">
+                        <span class="achievement-date">2020</span>
+                        <h3><i class="fas fa-award"></i> Top Performer — FDPICT001x</h3>
+                        <p>Recognized as Top Performer in the FDP on ICT for Education course.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-item reveal-up" data-year="2014">
+                    <div class="achievement-dot"></div>
+                    <div class="achievement-card">
+                        <span class="achievement-date">2014 – Present</span>
+                        <h3><i class="fas fa-chalkboard"></i> 10+ Years of Teaching</h3>
+                        <p>A decade-long journey as Assistant Professor at Future Institute of Technology, shaping
+                            hundreds of engineering students.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-item reveal-up" data-year="2013">
+                    <div class="achievement-dot"></div>
+                    <div class="achievement-card">
+                        <span class="achievement-date">2013 – 2014</span>
+                        <h3><i class="fas fa-search"></i> Junior Research Fellow</h3>
+                        <p>JRF at University of Calcutta, contributing to foundational research in electrical
+                            engineering.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FDP & Academic Activities -->
+            <div class="section-header" style="margin-top: 4rem;">
+                <h2 class="section-title" style="font-size: 1.8rem;">Academic Activities & FDP</h2>
+            </div>
+            <div class="fdp-grid">
+                <div class="fdp-card reveal-up">
+                    <i class="fas fa-laptop-code"></i>
+                    <h4>Digital Transformation in Teaching-Learning</h4>
+                    <span>FDP Course</span>
+                </div>
+                <div class="fdp-card reveal-up">
+                    <i class="fas fa-users"></i>
+                    <h4>Mentoring Educators in Educational Technology</h4>
+                    <span>FDP Course</span>
+                </div>
+                <div class="fdp-card reveal-up">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    <h4>Use of ICT in Education for Online & Blended Learning</h4>
+                    <span>FDP Course</span>
+                </div>
+                <div class="fdp-card reveal-up">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h4>Courseware Creation using Moodle for OBE</h4>
+                    <span>FDP Course</span>
+                </div>
+                <div class="fdp-card reveal-up">
+                    <i class="fas fa-satellite-dish"></i>
+                    <h4>Education Technology Refresher — IIT Kharagpur</h4>
+                    <span>Refresher Course</span>
+                </div>
+                <div class="fdp-card reveal-up">
+                    <i class="fas fa-user-tie"></i>
+                    <h4>Resource Person for FDP on Moodle</h4>
+                    <span>Resource Person</span>
+                </div>
+                <div class="fdp-card reveal-up">
+                    <i class="fas fa-tools"></i>
+                    <h4>Workshop Coordinator — PCB Design & Fabrication</h4>
+                    <span>Coordinator</span>
+                </div>
+                <div class="fdp-card reveal-up">
+                    <i class="fas fa-gavel"></i>
+                    <h4>Workshop on Intellectual Property</h4>
+                    <span>Workshop</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ PROFILES SECTION ═══════════════════ -->
+    <section class="section profiles-section" id="profiles">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-globe"></i> Online Presence</span>
+                <h2 class="section-title">Professional Profiles</h2>
+                <p class="section-subtitle">Find me across the web</p>
+            </div>
+
+            <div class="profiles-grid">
+                <a href="https://www.linkedin.com/in/debayanbh/" target="_blank" class="profile-card reveal-up"
+                    data-platform="linkedin">
+                    <div class="profile-icon"><i class="fab fa-linkedin-in"></i></div>
+                    <h3>LinkedIn</h3>
+                    <p>Professional network & career updates</p>
+                    <span class="profile-handle">@debayanbh</span>
+                </a>
+
+                <a href="https://www.naukri.com/mnjuser/profile" target="_blank" class="profile-card reveal-up"
+                    data-platform="naukri">
+                    <div class="profile-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3>Naukri</h3>
+                    <p>Career profile & professional skills</p>
+                    <span class="profile-handle">Career Profile</span>
+                </a>
+
+                <a href="https://debayanbh.wordpress.com/" target="_blank" class="profile-card reveal-up"
+                    data-platform="wordpress">
+                    <div class="profile-icon"><i class="fab fa-wordpress-simple"></i></div>
+                    <h3>WordPress Blog</h3>
+                    <p>Academic blog, travels & experiences</p>
+                    <span class="profile-handle">debayanbh.wordpress.com</span>
+                </a>
+
+                <a href="https://www.facebook.com/iamdebayan" target="_blank" class="profile-card reveal-up"
+                    data-platform="facebook">
+                    <div class="profile-icon"><i class="fab fa-facebook-f"></i></div>
+                    <h3>Facebook</h3>
+                    <p>Personal updates & community</p>
+                    <span class="profile-handle">@iamdebayan</span>
+                </a>
+
+                <a href="https://twitter.com/debayan_bh_2019" target="_blank" class="profile-card reveal-up"
+                    data-platform="twitter">
+                    <div class="profile-icon"><i class="fab fa-x-twitter"></i></div>
+                    <h3>X (Twitter)</h3>
+                    <p>Research thoughts & quick updates</p>
+                    <span class="profile-handle">@debayan_bh_2019</span>
+                </a>
+
+                <a href="https://www.youtube.com/channel/UCUNG6d0L3FJovL5Mn_WoX0g" target="_blank"
+                    class="profile-card reveal-up" data-platform="youtube">
+                    <div class="profile-icon"><i class="fab fa-youtube"></i></div>
+                    <h3>YouTube</h3>
+                    <p>Educational videos & lectures</p>
+                    <span class="profile-handle">Debayan's Channel</span>
+                </a>
+
+                <a href="https://www.instagram.com/2014db/" target="_blank" class="profile-card reveal-up"
+                    data-platform="instagram">
+                    <div class="profile-icon"><i class="fab fa-instagram"></i></div>
+                    <h3>Instagram</h3>
+                    <p>Life beyond academics</p>
+                    <span class="profile-handle">@2014db</span>
+                </a>
+
+                <a href="https://scholar.google.com/" target="_blank" class="profile-card reveal-up"
+                    data-platform="scholar">
+                    <div class="profile-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Google Scholar</h3>
+                    <p>Citations, h-index & publications</p>
+                    <span class="profile-handle">Scholar Profile</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ BLOG SECTION ═══════════════════ -->
+    <section class="section blog-section" id="blog">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-pen-fancy"></i> Blog</span>
+                <h2 class="section-title">Recent Blog Posts</h2>
+                <p class="section-subtitle">Snippets from my WordPress blog — experiences, travels, and reflections</p>
+            </div>
+
+            <div class="blog-grid">
+                <a href="https://debayanbh.wordpress.com/2025/04/05/industry-visit-banas-dairy-gujrat-apr04-2025/"
+                    target="_blank" class="blog-card reveal-up">
+                    <div class="blog-date">
+                        <span class="blog-day">05</span>
+                        <span class="blog-month">Apr 2025</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Industry Visit — Banas Dairy, Gujarat</h3>
+                        <p>A 113 km industrial trip from IIT Gandhinagar to the famous Banas Dairy at Palampur, as part
+                            of Electronic Instrumentation course...</p>
+                    </div>
+                    <span class="blog-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+
+                <a href="https://debayanbh.wordpress.com/2025/01/19/meet-with-a-fields-medal-winner/" target="_blank"
+                    class="blog-card reveal-up">
+                    <div class="blog-date">
+                        <span class="blog-day">19</span>
+                        <span class="blog-month">Jan 2025</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Meet with a Fields Medal Winner</h3>
+                        <p>Manjul Bhargava, Fields Medal-winning Mathematics Professor at Princeton, delivered a keynote
+                            at Ganit Sammelan, IIT Gandhinagar...</p>
+                    </div>
+                    <span class="blog-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+
+                <a href="https://debayanbh.wordpress.com/2023/03/23/workshop-rekhi-centre-iit-khagarpur/"
+                    target="_blank" class="blog-card reveal-up">
+                    <div class="blog-date">
+                        <span class="blog-day">23</span>
+                        <span class="blog-month">Mar 2023</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Workshop — Rekhi Centre, IIT Kharagpur</h3>
+                        <p>Experienced an enriching research workshop at the Rekhi Centre of Excellence for Science of
+                            Happiness, IIT Kharagpur...</p>
+                    </div>
+                    <span class="blog-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+
+                <a href="https://debayanbh.wordpress.com/2023/10/19/developing-creativity/" target="_blank"
+                    class="blog-card reveal-up">
+                    <div class="blog-date">
+                        <span class="blog-day">19</span>
+                        <span class="blog-month">Oct 2023</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Developing Creativity</h3>
+                        <p>Strategies to foster creativity — embracing curiosity, exploring new ideas, and enhancing
+                            problem-solving abilities...</p>
+                    </div>
+                    <span class="blog-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+            </div>
+
+            <div class="blog-cta reveal-up">
+                <a href="https://debayanbh.wordpress.com/" target="_blank" class="btn btn-outline">
+                    <i class="fab fa-wordpress-simple"></i> View All Posts on WordPress
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ CONTACT SECTION ═══════════════════ -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-paper-plane"></i> Contact</span>
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="section-subtitle">Have a question, want to collaborate, or just say hello?</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-building"></i></div>
+                        <div>
+                            <h3>Current Affiliation</h3>
+                            <p>PhD Scholar<br>IIT Gandhinagar<br>Palaj, Gandhinagar, Gujarat 382355</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-university"></i></div>
+                        <div>
+                            <h3>Teaching Position</h3>
+                            <p>Assistant Professor<br>Dept. of CSE (Data Science)<br>Future Institute of Technology,
+                                Kolkata</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-globe"></i></div>
+                        <div>
+                            <h3>Web</h3>
+                            <p>
+                                <a href="https://debayanbh.wordpress.com/" target="_blank">debayanbh.wordpress.com</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://www.linkedin.com/in/debayanbh/" target="_blank" title="LinkedIn"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/iamdebayan" target="_blank" title="Facebook"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com/debayan_bh_2019" target="_blank" title="X/Twitter"><i
+                                class="fab fa-x-twitter"></i></a>
+                        <a href="https://www.youtube.com/channel/UCUNG6d0L3FJovL5Mn_WoX0g" target="_blank"
+                            title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.instagram.com/2014db/" target="_blank" title="Instagram"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper reveal-right">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="subject">
+                                <option value="" disabled selected>What's this about?</option>
+                                <option value="collaboration">Research Collaboration</option>
+                                <option value="teaching">Teaching Inquiry</option>
+                                <option value="speaking">Speaking / Workshop Invitation</option>
+                                <option value="general">General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════ FOOTER ═══════════════════ -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path
+                    d="M0,64L48,58.7C96,53,192,43,288,48C384,53,480,75,576,80C672,85,768,75,864,69.3C960,64,1056,64,1152,69.3C1248,75,1344,85,1392,90.7L1440,96L1440,120L0,120Z">
+                </path>
+            </svg>
+        </div>
+        <div class="footer-content">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="logo-monogram">DB</span>
+                    <div>
+                        <strong>Debayan Bhattacharya</strong>
+                        <p>Researcher · Educator · Innovator</p>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#research">Research</a>
+                    <a href="#publications">Publications</a>
+                    <a href="#teaching">Teaching</a>
+                    <a href="#achievements">Achievements</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Debayan Bhattacharya. All rights reserved.</p>
+                <p class="footer-tagline">Built with passion for research and education.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
